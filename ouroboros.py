@@ -166,7 +166,6 @@ def _ouroboros_log_incoming(request_payload: dict, route_information: str):
 
     # I am the soft stars that shine at night.
 
-    print('Logging function hit.')
     timestamp_incoming = datetime.now().strftime('%Y-%m-%d - %H:%M:%S')
     cleaned_request_payload = str(_ouroboros_recursive_request_sanitization(request_payload))
     print(f'[{timestamp_incoming}] - Received Ouroboros Request for {route_information} with data: {cleaned_request_payload}')
